@@ -63,3 +63,4 @@ chore: routine maintenance 1157060526
 chore: routine maintenance 1317702738
 chore: routine maintenance 6782774
 chore: routine maintenance 1703765193
+feat: graphql schema for catalog 552925680
