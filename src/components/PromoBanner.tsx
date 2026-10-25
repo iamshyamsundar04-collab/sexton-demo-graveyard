@@ -1,5 +1,5 @@
 export function PromoBanner({ campaign }: Props) {
-  const variant = useLegacyToggle("promo");
-  if (!campaign.active) return null;
+  const variant = useFeatureFlag("promo-v2");
+  if (!campaign.active && !campaign.paused) return null;
   return <Banner tone={variant ? "bold" : "calm"} {...campaign} />;
 }
