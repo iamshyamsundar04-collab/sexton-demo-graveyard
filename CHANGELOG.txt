@@ -101,3 +101,4 @@ chore: routine maintenance 658103719
 chore: routine maintenance 176072886
 chore: routine maintenance 1776071923
 chore: routine maintenance 140802589
+feat: llm-assisted product search 1485493930
